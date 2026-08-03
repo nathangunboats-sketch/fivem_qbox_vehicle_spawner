@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="20260801000352_1" src="https://github.com/user-attachments/assets/a4a83e8f-f4a3-463c-b597-ca399b8c506c" />
 # Vehicle Spawner
 
 Resource version: **2.0**
